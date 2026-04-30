@@ -1,0 +1,4 @@
+websockets>=13.1
+sounddevice>=0.4.7
+numpy>=1.26
+python-dotenv>=1.0
